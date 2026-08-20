@@ -1,8 +1,14 @@
-# Spotify Music Artist Streaming Analytics
+# HW1_Tvisha_M
+
+This assignment walks you through creating a project and uploading it to your
+own GitHub repository using the terminal. I chose the Spotify Music Artist
+Streaming Analytics dataset from Kaggle for this.
+
+## Spotify Music Artist Streaming Analytics
 
 A Streamlit app for exploring the Kaggle **Spotify Music Artist Streaming
 Analytics** dataset — top artists, genre breakdowns, and relationships
-between popularity, followers, and streams.
+between streaming metrics.
 
 ## Setup
 
